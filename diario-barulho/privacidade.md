@@ -69,6 +69,10 @@ Os registros podem conter sons produzidos por vizinhos ou outras pessoas. Para p
 
 O relatório é um registro de apoio. Ele não é um laudo técnico e não tem valor legal garantido.
 
+## Transferência internacional
+
+Os dados dos anúncios são tratados pelo Google, que pode guardá-los em servidores fora do Brasil, com as garantias previstas na política dele e no art. 33 da LGPD. Os registros do app (áudio, barulhos, notas e relatórios) não saem do seu celular.
+
 ## Seus direitos (Lei Geral de Proteção de Dados, Lei 13.709/2018)
 
 Como os registros ficam só com você, você mesmo exerce seus direitos dentro do app, sem precisar pedir nada a ninguém. Sobre os dados dos anúncios, use as opções do Android e do Google citadas em "Anúncios":
@@ -80,7 +84,9 @@ Como os registros ficam só com você, você mesmo exerce seus direitos dentro d
 - Apagar tudo: em Ajustes, "Apagar todos os meus dados". Apaga todas as noites, áudios, anotações, ajustes e o lembrete. Não dá para desfazer.
 - Desinstalar o app também apaga todos os dados dele do celular.
 
-Se tiver dúvidas, fale com a gente pelo contato acima. Você também pode procurar a Autoridade Nacional de Proteção de Dados (ANPD), em gov.br/anpd.
+Se tiver dúvidas ou quiser fazer um pedido sobre seus dados, escreva para tavlabs84@gmail.com, que é o canal de atendimento ao titular. Respondemos em até 15 dias. Como o app é mantido por uma pessoa física de pequeno porte, não há encarregado (DPO) indicado, conforme a Resolução CD/ANPD nº 2/2022; o contato acima faz esse papel.
+
+Página com o passo a passo para apagar seus dados: https://tavlabs84.github.io/diario-barulho/excluir-dados.html Você também pode procurar a Autoridade Nacional de Proteção de Dados (ANPD), em gov.br/anpd.
 
 ## Por quanto tempo os dados ficam guardados
 
@@ -101,6 +107,10 @@ Os dados ficam na área privada do app, que outros apps não conseguem ler, e o 
 ## Crianças
 
 O app não é destinado a menores de 18 anos.
+
+## Termos de uso
+
+O uso do app também segue os termos de uso: https://tavlabs84.github.io/diario-barulho/termos.html
 
 ## Mudanças nesta política
 
