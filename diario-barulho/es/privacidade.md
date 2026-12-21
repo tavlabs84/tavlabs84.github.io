@@ -28,6 +28,8 @@ Contacto para preguntas y solicitudes sobre privacidad: tavlabs84@gmail.com
 - Fecha, hora, duración, volumen estimado en decibelios y tipo de cada ruido registrado.
 - Un resumen del volumen y del ruido de fondo de cada minuto de la noche.
 - Fragmentos de audio cortos de cada ruido, de hasta unos 20 segundos, para que sirvan como prueba. Puedes desactivarlo en Ajustes, en "Guardar audio de los ruidos". Este ajuste viene activado.
+- En la pantalla del registro, el interruptor "Guardar audio de las conversaciones" (activado por defecto) te permite dejar de guardar el audio cuando la IA oye una conversación, por ejemplo cuando tienes visitas. Desactivado, la app sigue anotando la fecha, la hora y el nivel de las conversaciones, solo que sin el audio.
+- Si usas "Queja con los vecinos": las noches que envías con "Enviar mis noches" llevan horas, niveles, tipos y notas (sin audio) solo a quien elijas; las noches que un vecino te envía se guardan en tu teléfono hasta que las borres o uses "Borrar todos mis datos".
 - Los fragmentos de audio pueden contener voces y conversaciones de vecinos o de personas de tu casa, cuando superan el límite configurado, con o sin música.
 - Lo que escribes en la app: dónde estaba colocado el teléfono, notas, correcciones de tipo, ruidos añadidos a mano y las acciones que anotas (como conversaciones con el vecino, avisos al administrador del edificio y números de referencia).
 - Tus ajustes, como la sensibilidad, la calibración, el recordatorio y los colores.
@@ -62,6 +64,10 @@ Según las leyes de privacidad de algunos estados de EE. UU., como California, d
 Para no participar en este intercambio: usa la opción del mensaje de privacidad, cuando la app lo muestre, o en Ajustes, "Opciones de privacidad de los anuncios" (cuando esté disponible en tu estado); o borra el identificador de publicidad en los ajustes de Android (Google > Anuncios). Según tu estado, también tienes derecho a saber qué datos se tratan, a que se borren o corrijan y a no participar, y no recibirás un trato distinto por usar estos derechos. Solicitudes: tavlabs84@gmail.com.
 
 Do Not Track: la app no tiene navegador web y no responde a las señales "Do Not Track". Google y sus socios publicitarios pueden recopilar información sobre tu actividad a lo largo del tiempo y en distintas apps, como se explica en "Anuncios".
+
+## Compra para quitar los anuncios
+
+Puedes pagar una vez para quitar los anuncios, en Ajustes, en "Quitar anuncios". El pago se hace en la pantalla de Google Play y lo gestiona Google, según la política de privacidad de Google: no recibimos los datos de tu tarjeta ni de tu forma de pago. La app solo pregunta a Google Play si tu cuenta compró el producto y guarda esa respuesta en el teléfono. En un teléfono nuevo, "Restaurar compra" hace la misma pregunta. Después de la compra, la app no muestra anuncios y, a partir de la siguiente vez que se abre, no inicia el SDK de Google AdMob.
 
 ## Lo que no hacemos
 

@@ -28,6 +28,8 @@ Contact for privacy questions and requests: tavlabs84@gmail.com
 - Date, time, duration, estimated volume in decibels and type of each recorded noise.
 - A summary of the volume and of the background noise for each minute of the night.
 - Short audio clips of each noise, up to about 20 seconds, to serve as evidence. You can turn this off in Settings, under "Keep audio of noises". This setting comes turned on.
+- On the recording screen, the "Keep audio of conversations" switch (on by default) lets you stop keeping audio when the AI hears talking, for example when you have guests. With it off, the app still logs the date, time and level of conversations, just without the audio.
+- If you use "Complaint with neighbours": the nights you send with "Send my nights" carry times, levels, types and notes (no audio) only to whoever you choose; nights a neighbour sends you are stored on your phone until you delete them or use "Delete all my data".
 - The audio clips may contain voices and conversations of neighbours or of people in your home, when they go above the configured limit, with or without music.
 - What you write in the app: where the phone was placed, notes, type corrections, noises added by hand and the actions you note down (such as talks with the neighbour, notices to the building manager and reference numbers).
 - Your settings, such as sensitivity, calibration, reminder and colours.
@@ -62,6 +64,10 @@ Under the privacy laws of some US states, such as California, letting the Google
 To opt out of this sharing: use the choice in the privacy message, when the app shows one, or in Settings, "Ad privacy options" (when available in your state); or delete the advertising ID in the Android settings (Google > Ads). Depending on your state, you also have the right to know what data is processed, to have it deleted or corrected and to opt out, and you will not be treated differently for using these rights. Requests: tavlabs84@gmail.com.
 
 Do Not Track: the app has no web browser and does not respond to "Do Not Track" signals. Google and its ad partners may collect information about your activity over time and across different apps, as described in "Ads".
+
+## Purchase to remove ads
+
+You can pay once to remove the ads, in Settings, under "Remove ads". The payment happens on the Google Play screen and is handled by Google, under Google's privacy policy: we do not receive your card or payment details. The app only asks Google Play whether your account bought the product and stores that answer on the phone. On a new phone, "Restore purchase" asks the same question. After the purchase, the app shows no ads and, from the next time it opens, does not start the Google AdMob SDK.
 
 ## What we do not do
 

@@ -28,6 +28,8 @@ Kontakt für Fragen und Anfragen zum Datenschutz: tavlabs84@gmail.com
 - Datum, Uhrzeit, Dauer, geschätzte Lautstärke in Dezibel und Art jedes aufgezeichneten Geräuschs.
 - Eine Zusammenfassung der Lautstärke und des Hintergrundgeräuschs für jede Minute der Nacht.
 - Kurze Tonausschnitte jedes Geräuschs von bis zu etwa 20 Sekunden, die als Nachweis dienen. Sie können dies in den Einstellungen unter "Ton der Geräusche speichern" ausschalten. Diese Einstellung ist ab Werk eingeschaltet.
+- Auf dem Aufnahmebildschirm können Sie mit dem Schalter "Ton von Gesprächen speichern" (ab Werk eingeschaltet) aufhören, Ton zu speichern, wenn die KI Gespräche hört, zum Beispiel wenn Sie Besuch haben. Ausgeschaltet notiert die App weiterhin Datum, Uhrzeit und Pegel der Gespräche, nur ohne Ton.
+- Wenn Sie "Beschwerde mit Nachbarn" nutzen: Die Nächte, die Sie mit "Meine Nächte senden" verschicken, enthalten Uhrzeiten, Pegel, Arten und Notizen (ohne Ton) und gehen nur an die Person, die Sie wählen; Nächte, die ein Nachbar Ihnen schickt, bleiben auf Ihrem Handy gespeichert, bis Sie sie löschen oder "Alle meine Daten löschen" verwenden.
 - Die Tonausschnitte können Stimmen und Gespräche von Nachbarn oder von Personen in Ihrer Wohnung enthalten, wenn sie über der eingestellten Grenze liegen, mit oder ohne Musik.
 - Was Sie in der App schreiben: wo das Handy lag, Notizen, Korrekturen der Geräuschart, von Hand eingetragene Geräusche und die Schritte, die Sie notieren (etwa Gespräche mit dem Nachbarn, Meldungen an die Hausverwaltung und Aktenzeichen).
 - Ihre Einstellungen, etwa Empfindlichkeit, Kalibrierung, Erinnerung und Farben.
@@ -62,6 +64,10 @@ Nach den Datenschutzgesetzen einiger US-Bundesstaaten, etwa Kaliforniens, kann e
 So widersprechen Sie dieser Weitergabe: über die Auswahl in der Datenschutzmitteilung, wenn die App sie anzeigt, oder in den Einstellungen unter "Datenschutzoptionen für Werbung" (wenn in Ihrem Bundesstaat verfügbar); oder indem Sie die Werbe-ID in den Android-Einstellungen löschen (Google > Werbung). Je nach Bundesstaat haben Sie außerdem das Recht zu erfahren, welche Daten verarbeitet werden, sie löschen oder berichtigen zu lassen und zu widersprechen, ohne dafür anders behandelt zu werden. Anfragen: tavlabs84@gmail.com.
 
 Do Not Track: Die App hat keinen Webbrowser und reagiert nicht auf "Do Not Track"-Signale. Google und seine Werbepartner können Informationen über Ihre Aktivität über längere Zeit und in verschiedenen Apps erheben, wie unter "Werbung" beschrieben.
+
+## Kauf zum Entfernen der Werbung
+
+Sie können einmalig bezahlen, um die Werbung zu entfernen, in den Einstellungen unter "Werbung entfernen". Die Zahlung erfolgt auf dem Bildschirm von Google Play und wird von Google nach der Datenschutzerklärung von Google abgewickelt: Wir erhalten weder Ihre Karte noch Ihre Zahlungsdaten. Die App fragt Google Play nur, ob Ihr Konto das Produkt gekauft hat, und speichert diese Antwort auf dem Handy. Auf einem neuen Handy stellt "Kauf wiederherstellen" dieselbe Frage. Nach dem Kauf zeigt die App keine Werbung und startet ab dem nächsten Öffnen das Google-AdMob-SDK nicht mehr.
 
 ## Was wir nicht tun
 

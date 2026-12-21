@@ -28,6 +28,8 @@ Contact voor vragen en verzoeken over privacy: tavlabs84@gmail.com
 - Datum, tijd, duur, geschat volume in decibel en soort van elk geregistreerd geluid.
 - Een samenvatting van het volume en van het achtergrondgeluid voor elke minuut van de nacht.
 - Korte audiofragmenten van elk geluid, tot ongeveer 20 seconden, als bewijs. Je kunt dit uitzetten in Instellingen, bij "Audio van geluiden bewaren". Deze instelling staat standaard aan.
+- Op het opnamescherm kun je met de schakelaar "Audio van gesprekken bewaren" (standaard aan) stoppen met het bewaren van audio als de AI praten hoort, bijvoorbeeld als je bezoek hebt. Staat hij uit, dan noteert de app nog steeds datum, tijd en niveau van de gesprekken, alleen zonder audio.
+- Als je "Klacht met buren" gebruikt: de nachten die je met "Mijn nachten versturen" verstuurt, bevatten tijden, niveaus, soorten en notities (zonder audio) en gaan alleen naar wie jij kiest; nachten die een buur jou stuurt, blijven op je telefoon tot je ze verwijdert of "Al mijn gegevens wissen" gebruikt.
 - De audiofragmenten kunnen stemmen en gesprekken bevatten van buren of van mensen in je huis, als ze boven de ingestelde grens komen, met of zonder muziek.
 - Wat je in de app schrijft: waar de telefoon lag, notities, correcties van het soort geluid, met de hand toegevoegde geluiden en de stappen die je noteert (zoals gesprekken met de buren, meldingen aan de beheerder van het gebouw en referentienummers).
 - Je instellingen, zoals gevoeligheid, kalibratie, herinnering en kleuren.
@@ -62,6 +64,10 @@ Volgens de privacywetten van sommige Amerikaanse staten, zoals Californië, kan 
 Zo maak je bezwaar tegen dit delen: met de keuze in de privacymelding, als de app die toont, of in Instellingen, "Privacyopties voor advertenties" (als die in jouw staat beschikbaar is); of door de advertentie-ID te verwijderen in de instellingen van Android (Google > Advertenties). Afhankelijk van je staat heb je ook het recht om te weten welke gegevens worden verwerkt, ze te laten verwijderen of corrigeren en bezwaar te maken, zonder dat je daardoor anders wordt behandeld. Verzoeken: tavlabs84@gmail.com.
 
 Do Not Track: de app heeft geen webbrowser en reageert niet op "Do Not Track"-signalen. Google en zijn advertentiepartners kunnen informatie over je activiteit verzamelen door de tijd heen en in verschillende apps, zoals beschreven bij "Advertenties".
+
+## Aankoop om advertenties te verwijderen
+
+Je kunt één keer betalen om de advertenties te verwijderen, in Instellingen, bij "Advertenties verwijderen". De betaling gebeurt op het scherm van Google Play en wordt door Google afgehandeld, volgens het privacybeleid van Google: wij ontvangen je kaart- of betaalgegevens niet. De app vraagt Google Play alleen of je account het product heeft gekocht en bewaart dat antwoord op de telefoon. Op een nieuwe telefoon stelt "Aankoop herstellen" dezelfde vraag. Na de aankoop toont de app geen advertenties en start hij vanaf de volgende keer openen de Google AdMob SDK niet meer.
 
 ## Wat we niet doen
 

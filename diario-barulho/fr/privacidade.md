@@ -28,6 +28,8 @@ Contact pour les questions et demandes relatives à la vie privée : tavlabs84@g
 - La date, l'heure, la durée, le volume estimé en décibels et le type de chaque bruit enregistré.
 - Un résumé du volume et du bruit de fond pour chaque minute de la nuit.
 - De courts extraits audio de chaque bruit, d'environ 20 secondes au maximum, pour servir de preuve. Vous pouvez désactiver cela dans Réglages, sous "Conserver l'audio des bruits". Ce réglage est activé par défaut.
+- Sur l'écran d'enregistrement, l'interrupteur "Conserver l'audio des conversations" (activé par défaut) vous permet d'arrêter de conserver l'audio quand l'IA entend une conversation, par exemple quand vous recevez du monde. Désactivé, l'application continue de noter la date, l'heure et le niveau des conversations, mais sans l'audio.
+- Si vous utilisez "Plainte avec les voisins" : les nuits que vous envoyez avec "Envoyer mes nuits" contiennent heures, niveaux, types et notes (sans audio) et ne vont qu'à la personne que vous choisissez ; les nuits qu'un voisin vous envoie sont conservées sur votre téléphone jusqu'à ce que vous les supprimiez ou utilisiez "Supprimer toutes mes données".
 - Les extraits audio peuvent contenir des voix et des conversations de voisins ou de personnes de votre foyer, lorsqu'elles dépassent le seuil réglé, avec ou sans musique.
 - Ce que vous écrivez dans l'application : l'endroit où le téléphone était posé, les notes, les corrections de type, les bruits ajoutés à la main et les démarches que vous notez (comme les discussions avec le voisin, les signalements au syndic et les numéros de référence).
 - Vos réglages, comme la sensibilité, l'étalonnage, le rappel et les couleurs.
@@ -62,6 +64,10 @@ Selon les lois sur la vie privée de certains États américains, comme la Calif
 Pour refuser ce partage : utilisez le choix proposé dans le message de confidentialité, quand l'application l'affiche, ou dans Réglages, "Options de confidentialité des annonces" (quand c'est proposé dans votre État) ; ou supprimez l'identifiant publicitaire dans les paramètres d'Android (Google > Annonces). Selon votre État, vous avez aussi le droit de savoir quelles données sont traitées, de les faire supprimer ou corriger et de refuser, sans être traité différemment pour avoir exercé ces droits. Demandes : tavlabs84@gmail.com.
 
 Do Not Track : l'application n'a pas de navigateur web et ne répond pas aux signaux « Do Not Track ». Google et ses partenaires publicitaires peuvent collecter des informations sur votre activité au fil du temps et dans différentes applications, comme expliqué dans « Annonces ».
+
+## Achat pour supprimer les publicités
+
+Vous pouvez payer une seule fois pour supprimer les publicités, dans Réglages, sous "Supprimer les publicités". Le paiement se fait sur l'écran de Google Play et est traité par Google, selon la politique de confidentialité de Google : nous ne recevons ni votre carte ni vos données de paiement. L'application demande seulement à Google Play si votre compte a acheté le produit et garde cette réponse sur le téléphone. Sur un nouveau téléphone, "Restaurer l'achat" pose la même question. Après l'achat, l'application n'affiche plus de publicités et, à partir de l'ouverture suivante, ne démarre plus le SDK Google AdMob.
 
 ## Ce que nous ne faisons pas
 
