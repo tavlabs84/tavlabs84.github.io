@@ -1,6 +1,6 @@
 # Datenschutzerklärung von Lärmtagebuch
 
-Letzte Aktualisierung: 20. Dezember 2026.
+Letzte Aktualisierung: 21. Dezember 2026.
 
 Dies ist die deutsche Fassung der Datenschutzerklärung der App, die in Brasilien als "Diário do Barulho" und in anderen Sprachen als "Lärmtagebuch" veröffentlicht wird. Weichen die Fassungen voneinander ab, gilt die portugiesische Fassung, soweit das Recht Ihres Landes nichts anderes bestimmt.
 
@@ -27,14 +27,13 @@ Kontakt für Fragen und Anfragen zum Datenschutz: tavlabs84@gmail.com
 
 - Datum, Uhrzeit, Dauer, geschätzte Lautstärke in Dezibel und Art jedes aufgezeichneten Geräuschs.
 - Eine Zusammenfassung der Lautstärke und des Hintergrundgeräuschs für jede Minute der Nacht.
-- Kurze Tonausschnitte jedes Geräuschs von bis zu etwa 20 Sekunden, die als Nachweis dienen. Sie können dies in den Einstellungen unter "Ton der Geräusche speichern" ausschalten.
+- Kurze Tonausschnitte jedes Geräuschs von bis zu etwa 20 Sekunden, die als Nachweis dienen. Sie können dies in den Einstellungen unter "Ton der Geräusche speichern" ausschalten. Diese Einstellung ist ab Werk eingeschaltet.
+- Die Tonausschnitte können Stimmen und Gespräche von Nachbarn oder von Personen in Ihrer Wohnung enthalten, wenn sie über der eingestellten Grenze liegen, mit oder ohne Musik.
 - Was Sie in der App schreiben: wo das Handy lag, Notizen, Korrekturen der Geräuschart, von Hand eingetragene Geräusche und die Schritte, die Sie notieren (etwa Gespräche mit dem Nachbarn, Meldungen an die Hausverwaltung und Aktenzeichen).
 - Ihre Einstellungen, etwa Empfindlichkeit, Kalibrierung, Erinnerung und Farben.
 
 ## Was nicht gespeichert wird
 
-- Wenn der Ton nur Sprache ohne Musik ist, notiert die App die Uhrzeit und die Lautstärke, speichert den Ton aber nicht.
-- Bitte beachten Sie: Wenn Musik läuft, etwa bei einer Party, kann der gespeicherte Tonausschnitt Stimmen zusammen mit der Musik enthalten.
 - Die App speichert weder Ihren Standort noch Kontakte, Fotos oder Daten anderer Apps.
 
 ## Werbung
@@ -47,7 +46,7 @@ Um Anzeigen auszuwählen und zu zeigen, erhebt das Google-AdMob-SDK folgende Dat
 - Geräteinformationen wie Modell, System und Sprache sowie die IP-Adresse (die auf die ungefähre Region schließen lassen kann);
 - Interaktionen mit den Anzeigen (ob sie erschienen sind, ob Sie darauf getippt haben) und Diagnosedaten des SDK selbst.
 
-Google verarbeitet diese Daten als Verantwortlicher nach seiner eigenen Richtlinie: https://policies.google.com/technologies/partner-sites. Mikrofonton, aufgezeichnete Geräusche, Notizen, Schritte und Berichte werden nicht an Google gesendet.
+Google verarbeitet diese Daten als Verantwortlicher nach seiner eigenen Richtlinie: https://policies.google.com/technologies/partner-sites. Mikrofonton, aufgezeichnete Geräusche, Notizen, Schritte und Berichte werden nicht an Google gesendet. Wenn Sie eingewilligt haben, können auch die im Einwilligungsformular genannten Werbepartner von Google diese Daten erhalten. Google und diese Partner können sie nutzen, um Werbung auf Grundlage Ihrer Aktivität in verschiedenen Apps und über längere Zeit anzuzeigen.
 
 Im Europäischen Wirtschaftsraum, im Vereinigten Königreich, in der Schweiz und an anderen Orten, an denen das Gesetz es verlangt, bittet die App Sie über das Einwilligungsformular von Google um Ihre Einwilligung, bevor Werbung gezeigt wird, und Sie können Ihre Wahl jederzeit in den Einstellungen unter "Datenschutzoptionen für Werbung" ändern. Überall können Sie die Werbe-ID in den Android-Einstellungen (Google > Werbung) löschen oder zurücksetzen.
 
@@ -55,6 +54,14 @@ Im Europäischen Wirtschaftsraum, im Vereinigten Königreich, in der Schweiz und
 
 - Werbung: Ihre Einwilligung, wo das Gesetz sie verlangt (zum Beispiel Art. 6 Abs. 1 lit. a DSGVO und die ePrivacy-Vorschriften zum Zugriff auf das Endgerät); anderswo unser berechtigtes Interesse daran, die App kostenlos anzubieten (Art. 6 Abs. 1 lit. f DSGVO; in Brasilien Art. 7 IX LGPD).
 - Alles andere bleibt auf Ihrem Handy und wird von uns nicht verarbeitet.
+
+## Vereinigte Staaten (Kalifornien und andere Bundesstaaten)
+
+Nach den Datenschutzgesetzen einiger US-Bundesstaaten, etwa Kaliforniens, kann es als "Weitergabe" (sharing) personenbezogener Daten oder als "zielgerichtete Werbung" gelten, wenn das Google-AdMob-SDK die Werbe-ID, Interaktionen mit Werbung und den ungefähren Standort (aus der IP-Adresse) erhebt, um Werbung auf Grundlage Ihrer Aktivität in anderen Apps anzuzeigen. Wir verkaufen Ihre Daten nicht gegen Geld, und die Aufzeichnungen der App verlassen Ihr Handy nie.
+
+So widersprechen Sie dieser Weitergabe: über die Auswahl in der Datenschutzmitteilung, wenn die App sie anzeigt, oder in den Einstellungen unter "Datenschutzoptionen für Werbung" (wenn in Ihrem Bundesstaat verfügbar); oder indem Sie die Werbe-ID in den Android-Einstellungen löschen (Google > Werbung). Je nach Bundesstaat haben Sie außerdem das Recht zu erfahren, welche Daten verarbeitet werden, sie löschen oder berichtigen zu lassen und zu widersprechen, ohne dafür anders behandelt zu werden. Anfragen: tavlabs84@gmail.com.
+
+Do Not Track: Die App hat keinen Webbrowser und reagiert nicht auf "Do Not Track"-Signale. Google und seine Werbepartner können Informationen über Ihre Aktivität über längere Zeit und in verschiedenen Apps erheben, wie unter "Werbung" beschrieben.
 
 ## Was wir nicht tun
 
@@ -72,7 +79,9 @@ Die zum Teilen erstellten Dateien (das PDF, das Tonpaket und die Sicherung) lös
 
 ## Zu anderen Personen, die in den Aufzeichnungen vorkommen
 
-Die Aufzeichnungen können Geräusche von Nachbarn oder anderen Personen enthalten. Zum Schutz derer, die sich nicht für eine Aufzeichnung entschieden haben, vermeidet die App es, Gespräche zu speichern, und behält nur kurze Ausschnitte des Lärms. Verwenden Sie die Aufzeichnungen nur, um das Lärmproblem zu lösen, zum Beispiel mit der Hausverwaltung, dem Vermieter oder den Behörden, und machen Sie sie nicht öffentlich. Sie sind dafür verantwortlich, wie Sie die Aufzeichnungen verwenden und dass Sie die Gesetze Ihres Landes zu Aufnahmen einhalten.
+Die Aufzeichnungen können Geräusche von Nachbarn oder anderen Personen enthalten. Die App behält nur kurze Ausschnitte der Momente, die über der Grenze lagen, aber diese Ausschnitte können Stimmen und Gespräche anderer Personen enthalten. Verwenden Sie die Aufzeichnungen nur, um das Lärmproblem zu lösen, zum Beispiel mit der Hausverwaltung, dem Vermieter oder den Behörden, und machen Sie sie nicht öffentlich. Sie entscheiden, wo und wann aufgezeichnet wird und mit wem Sie etwas teilen, und Sie allein sind für die Aufnahme verantwortlich, für ihre Verwendung und dafür, dass Sie die Gesetze zu Aufnahmen und Datenschutz an Ihrem Wohnort einhalten.
+
+In manchen Ländern ist es strafbar, das nichtöffentlich gesprochene Wort anderer Personen ohne deren Einwilligung aufzunehmen, auch in der eigenen Wohnung (zum Beispiel in Deutschland nach § 201 StGB, in Frankreich und in mehreren US-Bundesstaaten). Richten Sie das Handy auf die Stelle, von der der Lärm kommt, nicht auf Personen; verstecken Sie es nicht; sagen Sie den Menschen, die in Ihrer Wohnung leben oder arbeiten, dass es aufzeichnet; und hören Sie die Ausschnitte an, bevor Sie sie teilen. Wenn kein Ton gespeichert werden soll, schalten Sie "Ton der Geräusche speichern" in den Einstellungen aus.
 
 Der Bericht ist eine unterstützende Aufzeichnung. Er ist kein technisches Sachverständigengutachten und hat keinen garantierten rechtlichen Wert.
 

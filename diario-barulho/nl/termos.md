@@ -1,6 +1,6 @@
 # Gebruiksvoorwaarden van Geluidsdagboek
 
-Laatst bijgewerkt: 20 december 2026.
+Laatst bijgewerkt: 21 december 2026.
 
 Dit is de Nederlandse versie van de gebruiksvoorwaarden van de app die in Brazilië wordt uitgebracht als "Diário do Barulho" en in andere talen als "Geluidsdagboek". Als de versies van elkaar verschillen, gaat de Portugese versie voor, behalve als de wet van je land iets anders bepaalt.
 
@@ -10,12 +10,12 @@ Geluidsdagboek wordt aangeboden door Domingos Octavio Dias Ferran Souza, natuurl
 
 Contact: tavlabs84@gmail.com
 
-Door de app te installeren en te gebruiken ga je akkoord met deze voorwaarden en met het privacybeleid (https://tavlabs84.github.io/diario-barulho/nl/privacidade.html). Als je niet akkoord gaat, gebruik de app dan niet en verwijder hem.
+Door de app te installeren en te gebruiken ga je akkoord met deze voorwaarden en met het privacybeleid (https://tavlabs84.github.io/diario-barulho/nl/privacidade.html). Als je niet akkoord gaat, gebruik de app dan niet en verwijder hem. Voor de eerste opname vraagt de app je deze voorwaarden te accepteren.
 
 ## Wat de app doet
 
 - De app registreert het omgevingsgeluid tijdens de nacht, meet het geschatte geluidsniveau in decibel en stelt het soort geluid voor met kunstmatige intelligentie die op de telefoon zelf draait.
-- De app bewaart korte audiofragmenten van de geluiden, behalve als het geluid alleen spraak is.
+- De app bewaart korte audiofragmenten van de geluiden, die stemmen en gesprekken van andere mensen kunnen bevatten.
 - De app maakt pdf-rapporten, klachtteksten en back-ups, waarvan jij beslist of en met wie je ze deelt.
 
 ## Prijs en advertenties
@@ -36,7 +36,16 @@ Door de app te installeren en te gebruiken ga je akkoord met deze voorwaarden en
 - Gebruik de app alleen om geluid te registreren dat doordringt tot de plek waar je woont of verblijft, en om het geluidsprobleem op te lossen met wie kan helpen, zoals de buren, de beheerder van het gebouw, de verhuurder of de autoriteiten.
 - De opnames kunnen geluiden en stemmen van andere mensen bevatten. Respecteer hun privacy: maak de opnames niet openbaar, bijvoorbeeld op sociale media, en gebruik ze niet voor een ander doel. Je bent zelf verantwoordelijk voor hoe je de opnames en de rapporten gebruikt, en voor het naleven van de wetten over opnemen en privacy in je land.
 - Gebruik de app niet om in het geheim gesprekken van anderen op te nemen of om op te nemen in hun woning.
+- In sommige landen is het strafbaar om privégesprekken van anderen zonder hun toestemming op te nemen. Verstop de telefoon niet, vertel de mensen die in je huis wonen of werken dat hij opneemt en luister de fragmenten terug voordat je ze deelt.
 - Zorg goed voor de telefoon en voor de back-ups die je maakt: de registraties blijven alleen bij jou, en wij kunnen ze op geen enkele manier terughalen.
+
+## Anderen opnemen: gevolgen en verantwoordelijkheid
+
+- In veel landen en staten is het verboden om privégesprekken van anderen zonder hun toestemming op te nemen of zulke opnames door te geven. Afhankelijk van de plek kan dat een strafbaar feit zijn, met een boete of zelfs gevangenisstraf (in Duitsland bijvoorbeeld voorziet artikel 201 van het Wetboek van Strafrecht in een gevangenisstraf van maximaal 3 jaar of een boete), en het kan leiden tot een rechtszaak om de opgenomen persoon schadevergoeding te betalen.
+- Opnames van anderen openbaar maken, bijvoorbeeld op sociale media, kan hun privacy en portretrecht schenden en dezelfde gevolgen hebben.
+- De app neemt alleen op als jij de registratie start, en jij kiest waar de telefoon ligt, wanneer je opneemt, wat bewaard wordt en met wie je deelt. Daarom ben jij alleen verantwoordelijk voor de opnames die je maakt en voor hoe je ze gebruikt. Voor zover de wet het toestaat, zijn de app en de ontwikkelaar niet verantwoordelijk voor je opnames of voor hoe je ze gebruikt, en als iemand vanwege een opname van jou een eis of klacht tegen de ontwikkelaar indient, is die verantwoordelijkheid de jouwe.
+- Als je de app gebruikt om mensen onrechtmatig op te nemen of deze voorwaarden overtreedt, vervalt je recht om de app te gebruiken: je moet stoppen met het gebruik en de app verwijderen.
+- Twijfel je over de regels waar je woont, vraag dan juridisch advies voordat je opneemt of deelt.
 
 ## Beschikbaarheid en wijzigingen
 

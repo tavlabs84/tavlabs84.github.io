@@ -1,6 +1,6 @@
 # Conditions d'utilisation du Journal du Bruit
 
-Dernière mise à jour : 20 décembre 2026.
+Dernière mise à jour : 21 décembre 2026.
 
 Ceci est la version française des conditions d'utilisation de l'application publiée sous le nom « Diário do Barulho » au Brésil et sous le nom « Journal du Bruit » en français. En cas de divergence entre les versions, la version portugaise prévaut, sauf si la loi de votre pays en dispose autrement.
 
@@ -10,12 +10,12 @@ Le Journal du Bruit est fourni par Domingos Octavio Dias Ferran Souza, personne 
 
 Contact : tavlabs84@gmail.com
 
-En installant et en utilisant l'application, vous acceptez les présentes conditions et la politique de confidentialité (https://tavlabs84.github.io/diario-barulho/fr/privacidade.html). Si vous ne les acceptez pas, n'utilisez pas l'application et désinstallez-la.
+En installant et en utilisant l'application, vous acceptez les présentes conditions et la politique de confidentialité (https://tavlabs84.github.io/diario-barulho/fr/privacidade.html). Si vous ne les acceptez pas, n'utilisez pas l'application et désinstallez-la. Avant le premier enregistrement, l'application vous demande d'accepter ces conditions.
 
 ## Ce que fait l'application
 
 - Elle enregistre le son ambiant pendant la nuit, mesure le niveau sonore estimé en décibels et suggère le type de bruit grâce à une intelligence artificielle qui fonctionne sur le téléphone lui-même.
-- Elle conserve de courts extraits audio des bruits, sauf lorsque le son n'est que de la parole.
+- Elle conserve de courts extraits audio des bruits, qui peuvent contenir des voix et des conversations d'autres personnes.
 - Elle crée des rapports PDF, des textes de réclamation et des sauvegardes, que vous décidez de partager ou non, et avec qui.
 
 ## Prix et annonces
@@ -36,7 +36,16 @@ En installant et en utilisant l'application, vous acceptez les présentes condit
 - Utilisez l'application uniquement pour enregistrer le bruit qui parvient au lieu où vous habitez ou séjournez, et pour résoudre le problème de bruit avec ceux qui peuvent vous aider, comme le voisin, le syndic, le propriétaire ou les autorités.
 - Les enregistrements peuvent contenir des sons et des voix d'autres personnes. Respectez leur vie privée : ne rendez pas les enregistrements publics, par exemple sur les réseaux sociaux, et ne les utilisez pas à d'autres fins. Vous êtes responsable de l'usage que vous faites des enregistrements et des rapports, et du respect des lois sur l'enregistrement et la vie privée de votre pays.
 - N'utilisez pas l'application pour enregistrer en secret les conversations d'autres personnes ni à l'intérieur de leur domicile.
+- Dans certains pays, enregistrer les conversations privées d'autres personnes sans leur consentement est une infraction pénale. Ne cachez pas le téléphone, prévenez les personnes qui vivent ou travaillent chez vous qu'il enregistre et écoutez les extraits avant de les partager.
 - Prenez soin du téléphone et des sauvegardes que vous faites : les enregistrements restent uniquement chez vous, et nous n'avons aucun moyen de les récupérer.
+
+## Enregistrer d'autres personnes : conséquences et responsabilité
+
+- Dans de nombreux pays et États, enregistrer les conversations privées d'autres personnes sans leur consentement, ou transmettre ces enregistrements, est interdit. Selon le lieu, cela peut être une infraction pénale punie d'une amende, voire d'une peine de prison (par exemple, en Allemagne, l'article 201 du Code pénal prévoit jusqu'à 3 ans d'emprisonnement ou une amende), et peut conduire à une action en justice pour indemniser la personne enregistrée.
+- Rendre publics des enregistrements d'autres personnes, par exemple sur les réseaux sociaux, peut porter atteinte à leur vie privée et à leur droit à l'image et avoir les mêmes conséquences.
+- L'application n'enregistre que lorsque vous lancez l'enregistrement, et c'est vous qui choisissez où placer le téléphone, quand enregistrer, ce qui est conservé et avec qui partager. Vous êtes donc seul responsable des enregistrements que vous faites et de l'usage que vous en faites. Dans la mesure permise par la loi, ni l'application ni le développeur ne sont responsables de vos enregistrements ni de l'usage que vous en faites, et si quelqu'un présente une réclamation contre le développeur à cause d'un de vos enregistrements, cette responsabilité est la vôtre.
+- Si vous utilisez l'application pour enregistrer des personnes de manière illégale ou si vous ne respectez pas ces conditions, votre droit d'utiliser l'application prend fin : vous devez cesser de l'utiliser et la désinstaller.
+- En cas de doute sur les règles du lieu où vous vivez, demandez un conseil juridique avant d'enregistrer ou de partager.
 
 ## Disponibilité et modifications
 

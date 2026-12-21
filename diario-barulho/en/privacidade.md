@@ -1,6 +1,6 @@
 # Noise Diary privacy policy
 
-Last updated: December 20, 2026.
+Last updated: December 21, 2026.
 
 This is the English version of the privacy policy of the app published as "Diário do Barulho" in Brazil and as "Noise Diary" in other languages. If versions differ, the Portuguese version prevails, except where the law of your country says otherwise.
 
@@ -27,14 +27,13 @@ Contact for privacy questions and requests: tavlabs84@gmail.com
 
 - Date, time, duration, estimated volume in decibels and type of each recorded noise.
 - A summary of the volume and of the background noise for each minute of the night.
-- Short audio clips of each noise, up to about 20 seconds, to serve as evidence. You can turn this off in Settings, under "Keep audio of noises".
+- Short audio clips of each noise, up to about 20 seconds, to serve as evidence. You can turn this off in Settings, under "Keep audio of noises". This setting comes turned on.
+- The audio clips may contain voices and conversations of neighbours or of people in your home, when they go above the configured limit, with or without music.
 - What you write in the app: where the phone was placed, notes, type corrections, noises added by hand and the actions you note down (such as talks with the neighbour, notices to the building manager and reference numbers).
 - Your settings, such as sensitivity, calibration, reminder and colours.
 
 ## What is not stored
 
-- When the sound is only speech, without music, the app notes the time and the volume but does not keep the audio.
-- Please note: when there is music, as at a party, the stored audio clip may contain voices together with the music.
 - The app does not store your location, contacts, photos or data from other apps.
 
 ## Ads
@@ -47,7 +46,7 @@ To choose and show ads, the Google AdMob SDK collects and sends to Google:
 - device information, such as model, system and language, and the IP address (which may indicate the approximate region);
 - interactions with the ads (whether they appeared, whether you tapped) and diagnostic data from the SDK itself.
 
-Google processes this data as a controller, under its own policy: https://policies.google.com/technologies/partner-sites. Microphone audio, recorded noises, notes, actions and reports are not sent to Google.
+Google processes this data as a controller, under its own policy: https://policies.google.com/technologies/partner-sites. Microphone audio, recorded noises, notes, actions and reports are not sent to Google. Where you have given consent, Google's ad partners listed in the consent form may also receive this data. Google and these partners may use it to show ads based on your activity in different apps and over time.
 
 In the European Economic Area, the United Kingdom, Switzerland and other places where the law requires it, the app asks for your consent through Google's consent form before showing ads, and you can change your choice at any time in Settings, under "Ad privacy options". Anywhere, you can delete or reset the advertising ID in the Android settings (Google > Ads).
 
@@ -55,6 +54,14 @@ In the European Economic Area, the United Kingdom, Switzerland and other places 
 
 - Ads: your consent where the law requires it (for example, GDPR art. 6(1)(a) and the ePrivacy rules on access to the device); elsewhere, our legitimate interest in keeping the app free (GDPR art. 6(1)(f); in Brazil, LGPD art. 7, IX).
 - Everything else stays on your phone and is not processed by us.
+
+## United States (California and other states)
+
+Under the privacy laws of some US states, such as California, letting the Google AdMob SDK collect the advertising ID, interactions with ads and the approximate location (from the IP address) to show ads based on your activity in other apps may count as "sharing" personal information or as "targeted advertising". We do not sell your data for money, and the app's records never leave your phone.
+
+To opt out of this sharing: use the choice in the privacy message, when the app shows one, or in Settings, "Ad privacy options" (when available in your state); or delete the advertising ID in the Android settings (Google > Ads). Depending on your state, you also have the right to know what data is processed, to have it deleted or corrected and to opt out, and you will not be treated differently for using these rights. Requests: tavlabs84@gmail.com.
+
+Do Not Track: the app has no web browser and does not respond to "Do Not Track" signals. Google and its ad partners may collect information about your activity over time and across different apps, as described in "Ads".
 
 ## What we do not do
 
@@ -72,7 +79,9 @@ The files created for sharing (the PDF, the audio package and the backup) are de
 
 ## About other people who appear in the recordings
 
-The recordings may contain sounds made by neighbours or other people. To protect those who did not choose to be recorded, the app avoids keeping conversations and only keeps short clips of the noise. Use the recordings only to solve the noise problem, for example with the building manager, the landlord or the authorities, and do not make them public. You are responsible for how you use the recordings and for following the recording laws of your country.
+The recordings may contain sounds made by neighbours or other people. The app only keeps short clips of the moments that went above the limit, but these clips may contain other people's voices and conversations. Use the recordings only to solve the noise problem, for example with the building manager, the landlord or the authorities, and do not make them public. You decide where and when to record and whom to share with, and you alone are responsible for the recording, for how you use it and for following the recording and privacy laws where you live.
+
+In some places, recording other people's private conversations without their consent is a crime, even in your own home (for example in several US states, in Germany and in France). Point the phone at where the noise comes from, not at people; do not hide it; tell the people who live or work in your home that it is recording; and listen to the clips before you share them. If you do not want any audio kept, turn off "Keep audio of noises" in Settings.
 
 The report is a supporting record. It is not a technical expert report and has no guaranteed legal value.
 

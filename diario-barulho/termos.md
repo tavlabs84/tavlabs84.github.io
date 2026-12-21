@@ -1,6 +1,6 @@
 # Termos de uso do Diário do Barulho
 
-Última atualização: 20 de dezembro de 2026.
+Última atualização: 21 de dezembro de 2026.
 
 ## Quem oferece o app
 
@@ -8,12 +8,12 @@ O Diário do Barulho é oferecido por Domingos Octavio Dias Ferran Souza, pessoa
 
 Contato: tavlabs84@gmail.com
 
-Ao instalar e usar o app, você concorda com estes termos e com a política de privacidade (https://tavlabs84.github.io/diario-barulho/privacidade.html). Se não concordar, não use o app e desinstale-o.
+Ao instalar e usar o app, você concorda com estes termos e com a política de privacidade (https://tavlabs84.github.io/diario-barulho/privacidade.html). Se não concordar, não use o app e desinstale-o. Antes da primeira gravação, o app pede que você aceite estes termos.
 
 ## O que o app faz
 
 - Registra o som do ambiente durante a noite, mede o nível sonoro estimado em decibéis e sugere o tipo de barulho com inteligência artificial que roda no próprio celular.
-- Guarda trechos curtos de áudio dos barulhos, menos quando o som é só conversa.
+- Guarda trechos curtos de áudio dos barulhos, que podem ter vozes e conversas de outras pessoas.
 - Monta relatórios em PDF, textos de reclamação e cópias de segurança, que você decide se e com quem compartilha.
 
 ## Preço e anúncios
@@ -34,7 +34,16 @@ Ao instalar e usar o app, você concorda com estes termos e com a política de p
 - Use o app só para registrar barulho que chega ao lugar onde você mora ou está, e para resolver o problema de barulho com quem pode ajudar, como o vizinho, o síndico, a administradora ou as autoridades.
 - Os registros podem conter sons e vozes de outras pessoas. Respeite a privacidade e a imagem delas: não divulgue as gravações em público, como em redes sociais, e não as use para outro fim. Você responde pelo uso que fizer das gravações e dos relatórios.
 - Não use o app para gravar escondido conversas de outras pessoas nem dentro da casa delas.
+- Em alguns países, gravar conversas particulares de outras pessoas sem o consentimento delas é crime. Se usar o app fora do Brasil, não esconda o celular, avise quem mora ou trabalha na sua casa que ele está registrando e ouça os áudios antes de compartilhar.
 - Guarde bem o celular e as cópias de segurança que fizer: os registros ficam só com você, e nós não temos como recuperá-los.
+
+## Gravação de outras pessoas: consequências e responsabilidade
+
+- Em muitos países e estados, gravar conversas particulares de outras pessoas sem o consentimento delas, ou repassar essas gravações, é proibido. Conforme o lugar, isso pode ser crime, com multa ou até prisão (por exemplo, na Alemanha, o § 201 do Código Penal prevê prisão de até 3 anos ou multa), e pode levar a um processo para pagar indenização à pessoa gravada.
+- Divulgar gravações de outras pessoas, por exemplo em redes sociais, pode violar a privacidade e a imagem delas e ter as mesmas consequências.
+- O app só grava quando você liga o registro, e é você quem escolhe onde deixar o celular, quando gravar, o que guardar e com quem compartilhar. Por isso, você responde sozinho pelas gravações que fizer e pelo uso delas. Na medida permitida pela lei, o app e o desenvolvedor não se responsabilizam pelas gravações nem pelo uso que você fizer delas, e, se alguém fizer um pedido ou uma reclamação contra o desenvolvedor por causa de uma gravação sua, essa responsabilidade é sua.
+- Se você usar o app para gravar pessoas de forma ilegal ou descumprir estes termos, seu direito de usar o app termina: você deve parar de usá-lo e desinstalá-lo.
+- Se tiver dúvida sobre as regras do lugar onde mora, procure orientação jurídica antes de gravar ou compartilhar.
 
 ## Disponibilidade e mudanças
 

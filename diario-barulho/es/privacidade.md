@@ -1,6 +1,6 @@
 # Política de privacidad de Diario del Ruido
 
-Última actualización: 20 de diciembre de 2026.
+Última actualización: 21 de diciembre de 2026.
 
 Esta es la versión en español de la política de privacidad de la app publicada como "Diário do Barulho" en Brasil y como "Diario del Ruido" en otros idiomas. Si las versiones no coinciden, prevalece la versión en portugués, salvo que la ley de tu país disponga otra cosa.
 
@@ -27,14 +27,13 @@ Contacto para preguntas y solicitudes sobre privacidad: tavlabs84@gmail.com
 
 - Fecha, hora, duración, volumen estimado en decibelios y tipo de cada ruido registrado.
 - Un resumen del volumen y del ruido de fondo de cada minuto de la noche.
-- Fragmentos de audio cortos de cada ruido, de hasta unos 20 segundos, para que sirvan como prueba. Puedes desactivarlo en Ajustes, en "Guardar audio de los ruidos".
+- Fragmentos de audio cortos de cada ruido, de hasta unos 20 segundos, para que sirvan como prueba. Puedes desactivarlo en Ajustes, en "Guardar audio de los ruidos". Este ajuste viene activado.
+- Los fragmentos de audio pueden contener voces y conversaciones de vecinos o de personas de tu casa, cuando superan el límite configurado, con o sin música.
 - Lo que escribes en la app: dónde estaba colocado el teléfono, notas, correcciones de tipo, ruidos añadidos a mano y las acciones que anotas (como conversaciones con el vecino, avisos al administrador del edificio y números de referencia).
 - Tus ajustes, como la sensibilidad, la calibración, el recordatorio y los colores.
 
 ## Qué no se guarda
 
-- Cuando el sonido es solo habla, sin música, la app anota la hora y el volumen, pero no guarda el audio.
-- Ten en cuenta que, cuando hay música, como en una fiesta, el fragmento de audio guardado puede contener voces junto con la música.
 - La app no guarda tu ubicación, tus contactos, tus fotos ni datos de otras apps.
 
 ## Anuncios
@@ -47,7 +46,7 @@ Para elegir y mostrar anuncios, el SDK de Google AdMob recopila y envía a Googl
 - información del dispositivo, como el modelo, el sistema y el idioma, y la dirección IP (que puede indicar la región aproximada);
 - las interacciones con los anuncios (si aparecieron, si los tocaste) y datos de diagnóstico del propio SDK.
 
-Google trata estos datos como responsable del tratamiento, según su propia política: https://policies.google.com/technologies/partner-sites. El audio del micrófono, los ruidos registrados, las notas, las acciones y los informes no se envían a Google.
+Google trata estos datos como responsable del tratamiento, según su propia política: https://policies.google.com/technologies/partner-sites. El audio del micrófono, los ruidos registrados, las notas, las acciones y los informes no se envían a Google. Si diste tu consentimiento, los socios publicitarios de Google que aparecen en el formulario de consentimiento también pueden recibir estos datos. Google y estos socios pueden usarlos para mostrar anuncios según tu actividad en distintas apps y a lo largo del tiempo.
 
 En el Espacio Económico Europeo, el Reino Unido, Suiza y otros lugares donde la ley lo exige, la app te pide el consentimiento mediante el formulario de consentimiento de Google antes de mostrar anuncios, y puedes cambiar tu elección en cualquier momento en Ajustes, en "Opciones de privacidad de los anuncios". En cualquier lugar, puedes eliminar o restablecer el ID de publicidad en los ajustes de Android (Google > Anuncios).
 
@@ -55,6 +54,14 @@ En el Espacio Económico Europeo, el Reino Unido, Suiza y otros lugares donde la
 
 - Anuncios: tu consentimiento donde la ley lo exige (por ejemplo, art. 6.1.a del RGPD y las normas de ePrivacy sobre el acceso al dispositivo); en los demás lugares, nuestro interés legítimo en mantener la app gratuita (art. 6.1.f del RGPD; en Brasil, art. 7, IX de la LGPD).
 - Todo lo demás se queda en tu teléfono y no lo tratamos nosotros.
+
+## Estados Unidos (California y otros estados)
+
+Según las leyes de privacidad de algunos estados de EE. UU., como California, dejar que el SDK de Google AdMob recopile el identificador de publicidad, las interacciones con los anuncios y la ubicación aproximada (por la dirección IP) para mostrar anuncios según tu actividad en otras apps puede considerarse "compartir" datos personales o "publicidad dirigida". No vendemos tus datos por dinero, y los registros de la app nunca salen de tu teléfono.
+
+Para no participar en este intercambio: usa la opción del mensaje de privacidad, cuando la app lo muestre, o en Ajustes, "Opciones de privacidad de los anuncios" (cuando esté disponible en tu estado); o borra el identificador de publicidad en los ajustes de Android (Google > Anuncios). Según tu estado, también tienes derecho a saber qué datos se tratan, a que se borren o corrijan y a no participar, y no recibirás un trato distinto por usar estos derechos. Solicitudes: tavlabs84@gmail.com.
+
+Do Not Track: la app no tiene navegador web y no responde a las señales "Do Not Track". Google y sus socios publicitarios pueden recopilar información sobre tu actividad a lo largo del tiempo y en distintas apps, como se explica en "Anuncios".
 
 ## Lo que no hacemos
 
@@ -72,7 +79,9 @@ Los archivos creados para compartir (el PDF, el paquete de audios y la copia de 
 
 ## Sobre otras personas que aparecen en las grabaciones
 
-Las grabaciones pueden contener sonidos hechos por vecinos u otras personas. Para proteger a quienes no eligieron ser grabados, la app evita guardar conversaciones y solo guarda fragmentos cortos del ruido. Usa las grabaciones solo para resolver el problema del ruido, por ejemplo con el administrador del edificio, el propietario o las autoridades, y no las hagas públicas. Tú eres responsable de cómo usas las grabaciones y de cumplir las leyes sobre grabaciones de tu país.
+Las grabaciones pueden contener sonidos hechos por vecinos u otras personas. La app solo guarda fragmentos cortos de los momentos que superaron el límite, pero esos fragmentos pueden contener voces y conversaciones de otras personas. Usa las grabaciones solo para resolver el problema del ruido, por ejemplo con el administrador del edificio, el propietario o las autoridades, y no las hagas públicas. Tú decides dónde y cuándo grabar y con quién compartir, y eres el único responsable de la grabación, del uso que hagas de ella y de cumplir las leyes sobre grabaciones y privacidad del lugar donde vives.
+
+En algunos lugares, grabar las conversaciones privadas de otras personas sin su consentimiento es un delito, incluso en tu propia casa (por ejemplo, en varios estados de EE. UU., en Alemania y en Francia). Apunta el teléfono hacia donde viene el ruido, no hacia las personas; no lo escondas; avisa a quienes viven o trabajan en tu casa de que está grabando; y escucha los fragmentos antes de compartirlos. Si no quieres que se guarde ningún audio, desactiva "Guardar audio de los ruidos" en Ajustes.
 
 El informe es un registro de apoyo. No es un peritaje técnico y no tiene valor legal garantizado.
 

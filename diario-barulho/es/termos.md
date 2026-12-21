@@ -1,6 +1,6 @@
 # Términos de uso de Diario del Ruido
 
-Última actualización: 20 de diciembre de 2026.
+Última actualización: 21 de diciembre de 2026.
 
 Esta es la versión en español de los términos de uso de la app publicada como "Diário do Barulho" en Brasil y como "Diario del Ruido" en otros idiomas. Si las versiones no coinciden, prevalece la versión en portugués, salvo que la ley de tu país disponga otra cosa.
 
@@ -10,12 +10,12 @@ Diario del Ruido lo ofrece Domingos Octavio Dias Ferran Souza, persona física, 
 
 Contacto: tavlabs84@gmail.com
 
-Al instalar y usar la app, aceptas estos términos y la política de privacidad (https://tavlabs84.github.io/diario-barulho/es/privacidade.html). Si no estás de acuerdo, no uses la app y desinstálala.
+Al instalar y usar la app, aceptas estos términos y la política de privacidad (https://tavlabs84.github.io/diario-barulho/es/privacidade.html). Si no estás de acuerdo, no uses la app y desinstálala. Antes de la primera grabación, la app te pide que aceptes estos términos.
 
 ## Qué hace la app
 
 - Registra el sonido ambiente durante la noche, mide el nivel sonoro estimado en decibelios y sugiere el tipo de ruido con una inteligencia artificial que funciona en el propio teléfono.
-- Guarda fragmentos de audio cortos de los ruidos, salvo cuando el sonido es solo habla.
+- Guarda fragmentos de audio cortos de los ruidos, que pueden contener voces y conversaciones de otras personas.
 - Crea informes en PDF, textos de reclamación y copias de seguridad, que tú decides si compartes y con quién.
 
 ## Precio y anuncios
@@ -36,7 +36,16 @@ Al instalar y usar la app, aceptas estos términos y la política de privacidad 
 - Usa la app solo para registrar el ruido que llega al lugar donde vives o te alojas, y para resolver el problema del ruido con quienes pueden ayudar, como el vecino, el administrador del edificio, el propietario o las autoridades.
 - Las grabaciones pueden contener sonidos y voces de otras personas. Respeta su privacidad: no hagas públicas las grabaciones, por ejemplo en redes sociales, y no las uses para ningún otro fin. Tú eres responsable de cómo usas las grabaciones y los informes, y de cumplir las leyes sobre grabaciones y privacidad de tu país.
 - No uses la app para grabar en secreto conversaciones de otras personas ni dentro de su casa.
+- En algunos lugares, grabar las conversaciones privadas de otras personas sin su consentimiento es un delito. No escondas el teléfono, avisa a quienes viven o trabajan en tu casa de que está grabando y escucha los fragmentos antes de compartirlos.
 - Cuida bien el teléfono y las copias de seguridad que hagas: los registros se quedan solo contigo y no tenemos forma de recuperarlos.
+
+## Grabar a otras personas: consecuencias y responsabilidad
+
+- En muchos países y estados, grabar las conversaciones privadas de otras personas sin su consentimiento, o pasar esas grabaciones a otros, está prohibido. Según el lugar, puede ser un delito castigado con multa o incluso cárcel (por ejemplo, en Alemania, el artículo 201 del Código Penal prevé hasta 3 años de prisión o multa), y puede dar lugar a una demanda para indemnizar a la persona grabada.
+- Hacer públicas grabaciones de otras personas, por ejemplo en redes sociales, puede vulnerar su intimidad y su imagen y tener las mismas consecuencias.
+- La app solo graba cuando tú activas el registro, y eres tú quien elige dónde dejar el teléfono, cuándo grabar, qué guardar y con quién compartir. Por eso, respondes tú solo de las grabaciones que hagas y del uso que les des. En la medida en que lo permita la ley, ni la app ni el desarrollador se responsabilizan de tus grabaciones ni del uso que hagas de ellas, y si alguien presenta una reclamación contra el desarrollador por una grabación tuya, esa responsabilidad es tuya.
+- Si usas la app para grabar a personas de forma ilegal o incumples estos términos, tu derecho a usar la app termina: debes dejar de usarla y desinstalarla.
+- Si tienes dudas sobre las normas del lugar donde vives, busca asesoramiento jurídico antes de grabar o compartir.
 
 ## Disponibilidad y cambios
 

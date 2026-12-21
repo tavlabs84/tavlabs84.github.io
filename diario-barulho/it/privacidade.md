@@ -1,6 +1,6 @@
 # Informativa sulla privacy di Diario del Rumore
 
-Ultimo aggiornamento: 20 dicembre 2026.
+Ultimo aggiornamento: 21 dicembre 2026.
 
 Questa è la versione italiana dell'informativa sulla privacy dell'app pubblicata come "Diário do Barulho" in Brasile e come "Diario del Rumore" in italiano. In caso di differenze tra le versioni, prevale la versione portoghese, salvo quanto diversamente previsto dalla legge del tuo Paese.
 
@@ -27,14 +27,13 @@ Contatto per domande e richieste sulla privacy: tavlabs84@gmail.com
 
 - Data, ora, durata, volume stimato in decibel e tipo di ogni rumore registrato.
 - Un riepilogo del volume e del rumore di fondo per ogni minuto della notte.
-- Brevi clip audio di ogni rumore, fino a circa 20 secondi, da usare come prova. Puoi disattivarle in Impostazioni, alla voce "Salva l'audio dei rumori".
+- Brevi clip audio di ogni rumore, fino a circa 20 secondi, da usare come prova. Puoi disattivarle in Impostazioni, alla voce "Salva l'audio dei rumori". Questa impostazione è attiva per impostazione predefinita.
+- Le clip audio possono contenere voci e conversazioni di vicini o di persone di casa tua, quando superano la soglia impostata, con o senza musica.
 - Ciò che scrivi nell'app: dove era posizionato il telefono, note, correzioni del tipo, rumori aggiunti a mano e le azioni che annoti (come conversazioni con il vicino, segnalazioni all'amministratore di condominio e numeri di protocollo).
 - Le tue impostazioni, come sensibilità, calibrazione, promemoria e colori.
 
 ## Cosa non viene conservato
 
-- Quando il suono è solo voce, senza musica, l'app annota l'ora e il volume ma non conserva l'audio.
-- Attenzione: quando c'è musica, come durante una festa, la clip audio conservata può contenere voci insieme alla musica.
 - L'app non conserva la tua posizione, i contatti, le foto o dati di altre app.
 
 ## Annunci
@@ -47,7 +46,7 @@ Per scegliere e mostrare gli annunci, l'SDK di Google AdMob raccoglie e invia a 
 - informazioni sul dispositivo, come modello, sistema e lingua, e l'indirizzo IP (che può indicare la regione approssimativa);
 - le interazioni con gli annunci (se sono comparsi, se li hai toccati) e dati diagnostici dell'SDK stesso.
 
-Google tratta questi dati in qualità di titolare del trattamento, secondo la propria informativa: https://policies.google.com/technologies/partner-sites. L'audio del microfono, i rumori registrati, le note, le azioni e i report non vengono inviati a Google.
+Google tratta questi dati in qualità di titolare del trattamento, secondo la propria informativa: https://policies.google.com/technologies/partner-sites. L'audio del microfono, i rumori registrati, le note, le azioni e i report non vengono inviati a Google. Se hai dato il consenso, anche i partner pubblicitari di Google elencati nel modulo di consenso possono ricevere questi dati. Google e questi partner possono usarli per mostrare annunci in base alla tua attività in app diverse e nel tempo.
 
 Nello Spazio economico europeo, nel Regno Unito, in Svizzera e negli altri luoghi in cui la legge lo richiede, l'app chiede il tuo consenso tramite il modulo di consenso di Google prima di mostrare annunci, e puoi modificare la tua scelta in qualsiasi momento in Impostazioni, alla voce "Opzioni privacy degli annunci". Ovunque tu sia, puoi eliminare o reimpostare l'ID pubblicitario nelle impostazioni di Android (Google > Annunci).
 
@@ -55,6 +54,14 @@ Nello Spazio economico europeo, nel Regno Unito, in Svizzera e negli altri luogh
 
 - Annunci: il tuo consenso, dove la legge lo richiede (per esempio, art. 6, par. 1, lett. a) del GDPR (RGPD) e le norme ePrivacy sull'accesso al dispositivo); altrove, il nostro legittimo interesse a mantenere l'app gratuita (art. 6, par. 1, lett. f) del GDPR; in Brasile, art. 7, IX della LGPD).
 - Tutto il resto rimane sul tuo telefono e non viene trattato da noi.
+
+## Stati Uniti (California e altri Stati)
+
+Secondo le leggi sulla privacy di alcuni Stati degli USA, come la California, lasciare che l'SDK di Google AdMob raccolga l'identificativo pubblicitario, le interazioni con gli annunci e la posizione approssimativa (dall'indirizzo IP) per mostrare annunci in base alla tua attività in altre app può essere considerato una "condivisione" di dati personali o "pubblicità mirata". Non vendiamo i tuoi dati in cambio di denaro, e le registrazioni dell'app non lasciano mai il tuo telefono.
+
+Per rifiutare questa condivisione: usa la scelta nel messaggio sulla privacy, quando l'app lo mostra, oppure in Impostazioni, "Opzioni privacy degli annunci" (quando disponibile nel tuo Stato); oppure elimina l'identificativo pubblicitario nelle impostazioni di Android (Google > Annunci). A seconda del tuo Stato, hai anche il diritto di sapere quali dati vengono trattati, di farli cancellare o correggere e di rifiutare, senza essere trattato diversamente per aver esercitato questi diritti. Richieste: tavlabs84@gmail.com.
+
+Do Not Track: l'app non ha un browser web e non risponde ai segnali "Do Not Track". Google e i suoi partner pubblicitari possono raccogliere informazioni sulla tua attività nel tempo e in app diverse, come descritto in "Annunci".
 
 ## Cosa non facciamo
 
@@ -72,7 +79,9 @@ I file creati per la condivisione (il PDF, il pacchetto audio e il backup) vengo
 
 ## Le altre persone presenti nelle registrazioni
 
-Le registrazioni possono contenere suoni prodotti da vicini o da altre persone. Per tutelare chi non ha scelto di essere registrato, l'app evita di conservare le conversazioni e conserva solo brevi clip del rumore. Usa le registrazioni solo per risolvere il problema del rumore, per esempio con l'amministratore di condominio, il proprietario dell'immobile o le autorità, e non renderle pubbliche. Sei responsabile di come usi le registrazioni e del rispetto delle leggi sulle registrazioni del tuo Paese.
+Le registrazioni possono contenere suoni prodotti da vicini o da altre persone. L'app conserva solo brevi clip dei momenti che hanno superato la soglia, ma queste clip possono contenere voci e conversazioni di altre persone. Usa le registrazioni solo per risolvere il problema del rumore, per esempio con l'amministratore di condominio, il proprietario dell'immobile o le autorità, e non renderle pubbliche. Sei tu a decidere dove e quando registrare e con chi condividere, e sei l'unico responsabile della registrazione, dell'uso che ne fai e del rispetto delle leggi su registrazioni e privacy del luogo in cui vivi.
+
+In alcuni Paesi registrare le conversazioni private di altre persone senza il loro consenso è un reato, anche in casa propria (per esempio in diversi Stati degli USA, in Germania e in Francia). Punta il telefono verso il punto da cui arriva il rumore, non verso le persone; non nasconderlo; avvisa chi vive o lavora in casa tua che sta registrando; e ascolta le clip prima di condividerle. Se non vuoi conservare nessun audio, disattiva "Salva l'audio dei rumori" in Impostazioni.
 
 Il report è una documentazione di supporto. Non è una perizia tecnica e non ha valore legale garantito.
 

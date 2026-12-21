@@ -1,6 +1,6 @@
 # Politique de confidentialité du Journal du Bruit
 
-Dernière mise à jour : 20 décembre 2026.
+Dernière mise à jour : 21 décembre 2026.
 
 Ceci est la version française de la politique de confidentialité de l'application publiée sous le nom « Diário do Barulho » au Brésil et sous le nom « Journal du Bruit » en français. En cas de divergence entre les versions, la version portugaise prévaut, sauf si la loi de votre pays en dispose autrement.
 
@@ -27,14 +27,13 @@ Contact pour les questions et demandes relatives à la vie privée : tavlabs84@g
 
 - La date, l'heure, la durée, le volume estimé en décibels et le type de chaque bruit enregistré.
 - Un résumé du volume et du bruit de fond pour chaque minute de la nuit.
-- De courts extraits audio de chaque bruit, d'environ 20 secondes au maximum, pour servir de preuve. Vous pouvez désactiver cela dans Réglages, sous "Conserver l'audio des bruits".
+- De courts extraits audio de chaque bruit, d'environ 20 secondes au maximum, pour servir de preuve. Vous pouvez désactiver cela dans Réglages, sous "Conserver l'audio des bruits". Ce réglage est activé par défaut.
+- Les extraits audio peuvent contenir des voix et des conversations de voisins ou de personnes de votre foyer, lorsqu'elles dépassent le seuil réglé, avec ou sans musique.
 - Ce que vous écrivez dans l'application : l'endroit où le téléphone était posé, les notes, les corrections de type, les bruits ajoutés à la main et les démarches que vous notez (comme les discussions avec le voisin, les signalements au syndic et les numéros de référence).
 - Vos réglages, comme la sensibilité, l'étalonnage, le rappel et les couleurs.
 
 ## Ce qui n'est pas conservé
 
-- Lorsque le son n'est que de la parole, sans musique, l'application note l'heure et le volume mais ne conserve pas l'audio.
-- Attention : lorsqu'il y a de la musique, comme lors d'une fête, l'extrait audio conservé peut contenir des voix en même temps que la musique.
 - L'application ne conserve pas votre position, vos contacts, vos photos ni les données d'autres applications.
 
 ## Annonces
@@ -47,7 +46,7 @@ Pour choisir et afficher les annonces, le SDK Google AdMob collecte et envoie à
 - des informations sur l'appareil, comme le modèle, le système et la langue, ainsi que l'adresse IP (qui peut indiquer la région approximative) ;
 - les interactions avec les annonces (si elles se sont affichées, si vous avez appuyé dessus) et les données de diagnostic du SDK lui-même.
 
-Google traite ces données en tant que responsable du traitement, selon sa propre politique : https://policies.google.com/technologies/partner-sites. L'audio du microphone, les bruits enregistrés, les notes, les démarches et les rapports ne sont pas envoyés à Google.
+Google traite ces données en tant que responsable du traitement, selon sa propre politique : https://policies.google.com/technologies/partner-sites. L'audio du microphone, les bruits enregistrés, les notes, les démarches et les rapports ne sont pas envoyés à Google. Si vous avez donné votre consentement, les partenaires publicitaires de Google indiqués dans le formulaire de consentement peuvent aussi recevoir ces données. Google et ces partenaires peuvent les utiliser pour afficher des annonces selon votre activité dans différentes applications et au fil du temps.
 
 Dans l'Espace économique européen, au Royaume-Uni, en Suisse et dans les autres endroits où la loi l'exige, l'application vous demande votre consentement au moyen du formulaire de consentement de Google avant d'afficher des annonces, et vous pouvez modifier votre choix à tout moment dans Réglages, sous "Options de confidentialité des annonces". Partout, vous pouvez supprimer ou réinitialiser l'identifiant publicitaire dans les paramètres d'Android (Google > Annonces).
 
@@ -55,6 +54,14 @@ Dans l'Espace économique européen, au Royaume-Uni, en Suisse et dans les autre
 
 - Annonces : votre consentement lorsque la loi l'exige (par exemple, article 6, paragraphe 1, point a) du RGPD et les règles ePrivacy sur l'accès à l'appareil) ; ailleurs, notre intérêt légitime à maintenir l'application gratuite (article 6, paragraphe 1, point f) du RGPD ; au Brésil, article 7, IX de la LGPD).
 - Tout le reste reste sur votre téléphone et n'est pas traité par nous.
+
+## États-Unis (Californie et autres États)
+
+Selon les lois sur la vie privée de certains États américains, comme la Californie, laisser le SDK Google AdMob collecter l'identifiant publicitaire, les interactions avec les annonces et la localisation approximative (d'après l'adresse IP) pour afficher des annonces selon votre activité dans d'autres applications peut être considéré comme un « partage » de données personnelles ou comme de la « publicité ciblée ». Nous ne vendons pas vos données contre de l'argent, et les enregistrements de l'application ne quittent jamais votre téléphone.
+
+Pour refuser ce partage : utilisez le choix proposé dans le message de confidentialité, quand l'application l'affiche, ou dans Réglages, "Options de confidentialité des annonces" (quand c'est proposé dans votre État) ; ou supprimez l'identifiant publicitaire dans les paramètres d'Android (Google > Annonces). Selon votre État, vous avez aussi le droit de savoir quelles données sont traitées, de les faire supprimer ou corriger et de refuser, sans être traité différemment pour avoir exercé ces droits. Demandes : tavlabs84@gmail.com.
+
+Do Not Track : l'application n'a pas de navigateur web et ne répond pas aux signaux « Do Not Track ». Google et ses partenaires publicitaires peuvent collecter des informations sur votre activité au fil du temps et dans différentes applications, comme expliqué dans « Annonces ».
 
 ## Ce que nous ne faisons pas
 
@@ -72,7 +79,9 @@ Les fichiers créés pour le partage (le PDF, le paquet audio et la sauvegarde) 
 
 ## Les autres personnes présentes dans les enregistrements
 
-Les enregistrements peuvent contenir des sons produits par des voisins ou d'autres personnes. Pour protéger celles et ceux qui n'ont pas choisi d'être enregistrés, l'application évite de conserver les conversations et ne garde que de courts extraits du bruit. Utilisez les enregistrements uniquement pour résoudre le problème de bruit, par exemple avec le syndic, le propriétaire ou les autorités, et ne les rendez pas publics. Vous êtes responsable de l'usage que vous faites des enregistrements et du respect des lois sur l'enregistrement de votre pays.
+Les enregistrements peuvent contenir des sons produits par des voisins ou d'autres personnes. L'application ne garde que de courts extraits des moments qui ont dépassé le seuil, mais ces extraits peuvent contenir des voix et des conversations d'autres personnes. Utilisez les enregistrements uniquement pour résoudre le problème de bruit, par exemple avec le syndic, le propriétaire ou les autorités, et ne les rendez pas publics. C'est vous qui décidez où et quand enregistrer et avec qui partager, et vous êtes seul responsable de l'enregistrement, de l'usage que vous en faites et du respect des lois sur l'enregistrement et la vie privée du lieu où vous vivez.
+
+Dans certains pays, enregistrer les conversations privées d'autres personnes sans leur consentement est une infraction pénale, même chez soi (par exemple en France, en Allemagne et dans plusieurs États américains). Orientez le téléphone vers l'endroit d'où vient le bruit, pas vers les personnes ; ne le cachez pas ; prévenez les personnes qui vivent ou travaillent chez vous qu'il enregistre ; et écoutez les extraits avant de les partager. Si vous ne voulez garder aucun audio, désactivez "Conserver l'audio des bruits" dans Réglages.
 
 Le rapport est un document d'appui. Ce n'est pas une expertise technique et il n'a aucune valeur juridique garantie.
 

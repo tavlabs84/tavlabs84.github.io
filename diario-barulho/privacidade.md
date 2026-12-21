@@ -1,6 +1,6 @@
 # Política de privacidade do Diário do Barulho
 
-Última atualização: 20 de dezembro de 2026.
+Última atualização: 21 de dezembro de 2026.
 
 ## Resumo
 
@@ -25,14 +25,13 @@ Contato para dúvidas sobre privacidade: tavlabs84@gmail.com
 
 - Data, hora, duração, volume estimado em decibéis e tipo de cada barulho registrado.
 - Um resumo do volume e do ruído de fundo a cada minuto da noite.
-- Trechos curtos de áudio de cada barulho, de até cerca de 20 segundos, para servir de prova. Você pode desligar isso em Ajustes, em "Guardar áudio dos barulhos".
+- Trechos curtos de áudio de cada barulho, de até cerca de 20 segundos, para servir de prova. Você pode desligar isso em Ajustes, em "Guardar áudio dos barulhos". Esse ajuste vem ligado.
+- Os trechos de áudio podem ter vozes e conversas de vizinhos ou de pessoas da sua casa, quando passam do limite configurado, com ou sem música.
 - O que você escrever no app: o local onde o celular ficou, notas, correções de tipo, barulhos anotados à mão e as providências que você anotar (como conversas com o vizinho, avisos ao síndico e números de protocolo).
 - Seus ajustes, como sensibilidade, calibração, lembrete e cores.
 
 ## O que não fica guardado
 
-- Quando o som é só conversa, sem música, o app anota a hora e o volume, mas não guarda o áudio.
-- Atenção: quando há música, como numa festa, o trecho de áudio guardado pode ter vozes junto com a música.
 - O app não guarda a sua localização, contatos, fotos nem dados de outros apps.
 
 ## Anúncios
@@ -45,9 +44,17 @@ Para escolher e mostrar os anúncios, o SDK do Google AdMob coleta e envia ao Go
 - informações do aparelho, como modelo, sistema e idioma, e o endereço IP (que pode indicar a região aproximada);
 - interações com os anúncios (se apareceram, se você tocou) e dados de diagnóstico do próprio SDK.
 
-O Google trata esses dados como controlador, conforme a política dele: https://policies.google.com/technologies/partner-sites. O áudio do microfone, os barulhos registrados, as notas, as providências e os relatórios não são enviados ao Google.
+O Google trata esses dados como controlador, conforme a política dele: https://policies.google.com/technologies/partner-sites. O áudio do microfone, os barulhos registrados, as notas, as providências e os relatórios não são enviados ao Google. Se você deu consentimento, os parceiros de anúncios do Google listados no formulário de consentimento também podem receber esses dados. O Google e esses parceiros podem usá-los para mostrar anúncios conforme a sua atividade em vários apps ao longo do tempo.
 
 Onde a lei exige (por exemplo, na Europa), o app pede seu consentimento antes de anúncios personalizados, e você pode mudar a escolha em Ajustes, em "Opções de privacidade dos anúncios". Em qualquer lugar, você pode apagar ou redefinir o identificador de publicidade nas configurações do Android (Google > Anúncios). Para o tratamento feito pelo app, a base legal é o legítimo interesse de manter o app gratuito (LGPD, art. 7º, IX) e, onde exigido, o seu consentimento.
+
+## Estados Unidos (Califórnia e outros estados)
+
+Pelas leis de privacidade de alguns estados americanos, como a Califórnia, deixar o SDK do Google AdMob coletar o identificador de publicidade, as interações com os anúncios e a localização aproximada (pelo endereço IP) para mostrar anúncios conforme a sua atividade em outros apps pode ser considerado "compartilhamento" de dados pessoais ou "publicidade direcionada". Não vendemos seus dados por dinheiro, e os registros do app nunca saem do seu celular.
+
+Para recusar esse compartilhamento: use a escolha da mensagem de privacidade, quando o app mostrar, ou em Ajustes, "Opções de privacidade dos anúncios" (quando disponível no seu estado); ou apague o identificador de publicidade nas configurações do Android (Google > Anúncios). Conforme o estado, você também tem direito de saber quais dados são tratados, de pedir que sejam apagados ou corrigidos e de recusar, sem ser tratado de forma diferente por isso. Pedidos: tavlabs84@gmail.com.
+
+Do Not Track: o app não tem navegador e não responde a sinais "Do Not Track". O Google e seus parceiros de anúncios podem coletar informações sobre a sua atividade ao longo do tempo e em vários apps, como explicado em "Anúncios".
 
 ## O que nós não fazemos
 
@@ -65,7 +72,9 @@ Os arquivos criados para compartilhar (o PDF, o pacote de áudios e a cópia de 
 
 ## Sobre as outras pessoas que aparecem nos registros
 
-Os registros podem conter sons produzidos por vizinhos ou outras pessoas. Para proteger quem não escolheu ser gravado, o app evita guardar conversas e guarda só trechos curtos do barulho. Use os registros apenas para resolver o problema de barulho, por exemplo com o síndico, a administração do condomínio ou as autoridades, e não os divulgue publicamente. Você é responsável pelo uso que fizer das gravações.
+Os registros podem conter sons produzidos por vizinhos ou outras pessoas. O app guarda só trechos curtos dos momentos que passaram do limite, mas esses trechos podem ter vozes e conversas de outras pessoas. Use os registros apenas para resolver o problema de barulho, por exemplo com o síndico, a administração do condomínio ou as autoridades, e não os divulgue publicamente. É você quem decide onde e quando registrar e com quem compartilhar, e você é o único responsável pela gravação, pelo uso que fizer dela e por respeitar as leis de gravação e de privacidade do lugar onde mora.
+
+Em alguns países, gravar conversas particulares de outras pessoas sem o consentimento delas é crime, mesmo dentro de casa (por exemplo, em vários estados dos EUA, na Alemanha e na França). Aponte o celular para o lado de onde vem o barulho, não para as pessoas; não esconda o aparelho; avise quem mora ou trabalha na sua casa que ele está registrando; e ouça os áudios antes de compartilhar. Se não quiser guardar nenhum áudio, desligue "Guardar áudio dos barulhos" em Ajustes.
 
 O relatório é um registro de apoio. Ele não é um laudo técnico e não tem valor legal garantido.
 
@@ -87,6 +96,8 @@ Como os registros ficam só com você, você mesmo exerce seus direitos dentro d
 Se tiver dúvidas ou quiser fazer um pedido sobre seus dados, escreva para tavlabs84@gmail.com, que é o canal de atendimento ao titular. Respondemos em até 15 dias. Como o app é mantido por uma pessoa física de pequeno porte, não há encarregado (DPO) indicado, conforme a Resolução CD/ANPD nº 2/2022; o contato acima faz esse papel.
 
 Página com o passo a passo para apagar seus dados: https://tavlabs84.github.io/diario-barulho/excluir-dados.html Você também pode procurar a Autoridade Nacional de Proteção de Dados (ANPD), em gov.br/anpd.
+
+Se você mora no Espaço Económico Europeu (por exemplo, em Portugal), também vale o Regulamento Geral sobre a Proteção de Dados (RGPD). A base legal dos anúncios é o seu consentimento (art. 6.º, n.º 1, alínea a), e as regras de privacidade eletrónica sobre acesso ao aparelho). Você tem direito de acesso, retificação, apagamento, limitação, oposição e portabilidade, e de retirar o consentimento a qualquer momento em Ajustes, "Opções de privacidade dos anúncios", sem afetar o que foi feito antes. Também pode apresentar reclamação à autoridade de proteção de dados do seu país (em Portugal, a CNPD). O Google pode tratar os dados dos anúncios fora do Espaço Económico Europeu, com as cláusulas contratuais-tipo da Comissão Europeia.
 
 ## Por quanto tempo os dados ficam guardados
 

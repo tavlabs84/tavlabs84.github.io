@@ -1,6 +1,6 @@
 # Privacybeleid van Geluidsdagboek
 
-Laatst bijgewerkt: 20 december 2026.
+Laatst bijgewerkt: 21 december 2026.
 
 Dit is de Nederlandse versie van het privacybeleid van de app die in Brazilië wordt uitgebracht als "Diário do Barulho" en in andere talen als "Geluidsdagboek". Als de versies van elkaar verschillen, gaat de Portugese versie voor, behalve als de wet van je land iets anders bepaalt.
 
@@ -27,14 +27,13 @@ Contact voor vragen en verzoeken over privacy: tavlabs84@gmail.com
 
 - Datum, tijd, duur, geschat volume in decibel en soort van elk geregistreerd geluid.
 - Een samenvatting van het volume en van het achtergrondgeluid voor elke minuut van de nacht.
-- Korte audiofragmenten van elk geluid, tot ongeveer 20 seconden, als bewijs. Je kunt dit uitzetten in Instellingen, bij "Audio van geluiden bewaren".
+- Korte audiofragmenten van elk geluid, tot ongeveer 20 seconden, als bewijs. Je kunt dit uitzetten in Instellingen, bij "Audio van geluiden bewaren". Deze instelling staat standaard aan.
+- De audiofragmenten kunnen stemmen en gesprekken bevatten van buren of van mensen in je huis, als ze boven de ingestelde grens komen, met of zonder muziek.
 - Wat je in de app schrijft: waar de telefoon lag, notities, correcties van het soort geluid, met de hand toegevoegde geluiden en de stappen die je noteert (zoals gesprekken met de buren, meldingen aan de beheerder van het gebouw en referentienummers).
 - Je instellingen, zoals gevoeligheid, kalibratie, herinnering en kleuren.
 
 ## Wat er niet wordt bewaard
 
-- Als het geluid alleen spraak is, zonder muziek, noteert de app de tijd en het volume, maar bewaart hij de audio niet.
-- Let op: als er muziek is, zoals bij een feest, kan het bewaarde audiofragment stemmen bevatten samen met de muziek.
 - De app bewaart je locatie, contacten, foto's en gegevens van andere apps niet.
 
 ## Advertenties
@@ -47,7 +46,7 @@ Om advertenties te kiezen en te tonen verzamelt de Google AdMob-SDK de volgende 
 - informatie over het toestel, zoals model, systeem en taal, en het IP-adres (dat de regio bij benadering kan aangeven);
 - interacties met de advertenties (of ze verschenen, of je erop tikte) en diagnostische gegevens van de SDK zelf.
 
-Google verwerkt deze gegevens als verwerkingsverantwoordelijke, volgens zijn eigen beleid: https://policies.google.com/technologies/partner-sites. Audio van de microfoon, geregistreerde geluiden, notities, stappen en rapporten worden niet naar Google gestuurd.
+Google verwerkt deze gegevens als verwerkingsverantwoordelijke, volgens zijn eigen beleid: https://policies.google.com/technologies/partner-sites. Audio van de microfoon, geregistreerde geluiden, notities, stappen en rapporten worden niet naar Google gestuurd. Als je toestemming hebt gegeven, kunnen ook de advertentiepartners van Google die in het toestemmingsformulier staan deze gegevens ontvangen. Google en deze partners kunnen ze gebruiken om advertenties te tonen op basis van je activiteit in verschillende apps en door de tijd heen.
 
 In de Europese Economische Ruimte, het Verenigd Koninkrijk, Zwitserland en andere plaatsen waar de wet dat vereist, vraagt de app je toestemming via het toestemmingsformulier van Google voordat er advertenties worden getoond, en je kunt je keuze op elk moment wijzigen in Instellingen, bij "Privacyopties voor advertenties". Overal kun je de advertentie-ID verwijderen of opnieuw instellen in de Android-instellingen (Google > Advertenties).
 
@@ -55,6 +54,14 @@ In de Europese Economische Ruimte, het Verenigd Koninkrijk, Zwitserland en ander
 
 - Advertenties: je toestemming waar de wet die vereist (bijvoorbeeld art. 6, lid 1, onder a, AVG en de ePrivacyregels over toegang tot het toestel); elders ons gerechtvaardigd belang om de app gratis te houden (art. 6, lid 1, onder f, AVG; in Brazilië art. 7, IX, LGPD).
 - Al het andere blijft op je telefoon en wordt niet door ons verwerkt.
+
+## Verenigde Staten (Californië en andere staten)
+
+Volgens de privacywetten van sommige Amerikaanse staten, zoals Californië, kan het als het "delen" van persoonsgegevens of als "gerichte advertenties" gelden wanneer de Google AdMob-SDK de advertentie-ID, interacties met advertenties en de geschatte locatie (via het IP-adres) verzamelt om advertenties te tonen op basis van je activiteit in andere apps. We verkopen je gegevens niet voor geld, en de registraties van de app verlaten je telefoon nooit.
+
+Zo maak je bezwaar tegen dit delen: met de keuze in de privacymelding, als de app die toont, of in Instellingen, "Privacyopties voor advertenties" (als die in jouw staat beschikbaar is); of door de advertentie-ID te verwijderen in de instellingen van Android (Google > Advertenties). Afhankelijk van je staat heb je ook het recht om te weten welke gegevens worden verwerkt, ze te laten verwijderen of corrigeren en bezwaar te maken, zonder dat je daardoor anders wordt behandeld. Verzoeken: tavlabs84@gmail.com.
+
+Do Not Track: de app heeft geen webbrowser en reageert niet op "Do Not Track"-signalen. Google en zijn advertentiepartners kunnen informatie over je activiteit verzamelen door de tijd heen en in verschillende apps, zoals beschreven bij "Advertenties".
 
 ## Wat we niet doen
 
@@ -72,7 +79,9 @@ De bestanden die voor het delen worden gemaakt (de pdf, het audiopakket en de ba
 
 ## Over andere mensen die in de opnames voorkomen
 
-De opnames kunnen geluiden bevatten van buren of andere mensen. Om mensen te beschermen die er niet voor kozen om opgenomen te worden, vermijdt de app het bewaren van gesprekken en bewaart hij alleen korte fragmenten van het geluid. Gebruik de opnames alleen om het geluidsprobleem op te lossen, bijvoorbeeld met de beheerder van het gebouw, de verhuurder of de autoriteiten, en maak ze niet openbaar. Je bent zelf verantwoordelijk voor hoe je de opnames gebruikt en voor het naleven van de wetten over opnemen in je land.
+De opnames kunnen geluiden bevatten van buren of andere mensen. De app bewaart alleen korte fragmenten van de momenten die boven de grens kwamen, maar die fragmenten kunnen stemmen en gesprekken van andere mensen bevatten. Gebruik de opnames alleen om het geluidsprobleem op te lossen, bijvoorbeeld met de beheerder van het gebouw, de verhuurder of de autoriteiten, en maak ze niet openbaar. Jij beslist waar en wanneer je opneemt en met wie je iets deelt, en jij alleen bent verantwoordelijk voor de opname, voor hoe je die gebruikt en voor het naleven van de wetten over opnemen en privacy waar je woont.
+
+In sommige landen is het strafbaar om privégesprekken van anderen zonder hun toestemming op te nemen, ook in je eigen huis (bijvoorbeeld in Duitsland, in Frankrijk en in verschillende Amerikaanse staten). In Nederland mag je in je eigen woning opnemen met een apparaat dat niet verborgen is. Richt de telefoon op de plek waar het geluid vandaan komt, niet op mensen; verstop hem niet; vertel de mensen die in je huis wonen of werken dat hij opneemt; en luister de fragmenten terug voordat je ze deelt. Wil je geen audio bewaren, zet dan "Audio van geluiden bewaren" uit in Instellingen.
 
 Het rapport is een ondersteunende registratie. Het is geen technisch meetrapport en heeft geen gegarandeerde juridische waarde.
 
